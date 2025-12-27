@@ -1,5 +1,13 @@
 <template>
   <UApp>
-    <NuxtPage />
+    <AppHeader />
+
+    <UMain >
+      <NuxtLayout>
+        <NuxtPage />
+      </NuxtLayout>
+    </UMain>
+
+    <AppFooter />
   </UApp>
 </template>
